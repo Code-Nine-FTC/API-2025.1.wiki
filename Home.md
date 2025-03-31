@@ -1,7 +1,7 @@
 Bem-vindo à Home da API-2025.1!
 🔗 Links das páginas do Wiki
 
-* Sprint 1: [acesse aqui!]()
+* Sprint 1: [acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Sprint-1)
 * Sprint 2: [Em Processo!]
 * Sprint 3: [Em Processo!]
 * DEVOPS: [acesse aqui!]()
