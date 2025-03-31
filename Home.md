@@ -1,4 +1,4 @@
-Bem-vindo à Home da API-2025.1!
+# Bem-vindo à Home da API-2025.1!
 
 ## 🔗 Links das páginas do Wiki
 
