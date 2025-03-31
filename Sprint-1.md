@@ -7,7 +7,7 @@
 
 # 📑 Sobre o projeto:
 
-* PDesenvolvido por alunos do 4º semestre de Desenvolvimento de Software Multiplataforma para o API, este projeto visa a coleta e processamento de dados de Estações Meteorológicas. O sistema permite inserção e busca de dados, além da exibição de estatísticas em gráficos interativos. A iniciativa atende à demanda da Tecsus para o monitoramento ambiental, utilizando sensores de baixo custo para medir vento, chuva, umidade, temperatura e pressão. Os dados são transmitidos para um servidor e exibidos em um portal com dashboards e relatórios, promovendo também a aprendizagem baseada em problemas.
+* Desenvolvido por alunos do 4º semestre de Desenvolvimento de Software Multiplataforma para o API, este projeto visa a coleta e processamento de dados de Estações Meteorológicas. O sistema permite inserção e busca de dados, além da exibição de estatísticas em gráficos interativos. A iniciativa atende à demanda da Tecsus para o monitoramento ambiental, utilizando sensores de baixo custo para medir vento, chuva, umidade, temperatura e pressão. Os dados são transmitidos para um servidor e exibidos em um portal com dashboards e relatórios, promovendo também a aprendizagem baseada em problemas.
 
 * Na primeira entrega, foram definidos a arquitetura em blocos do projeto e os recursos essenciais para parâmetros, estações e alertas, permitindo cadastro, visualização, edição e exclusão.
 
