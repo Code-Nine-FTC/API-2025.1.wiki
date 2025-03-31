@@ -36,7 +36,7 @@
 <h2> Fluxo de Desenvolvimento <h2>
 O fluxo de desenvolvimento é organizado em uma estratégia de branches para garantir um processo eficiente e seguro:
 
- Branch “main”: Representa a versão estável do código, pronta para ser usada em produção.
+ Branch “main”: Representa a versão estável do código, pronto para ser usada em produção.
 
 * Branch “develop”: Serve como o ambiente principal de desenvolvimento onde as novas funcionalidades e correções são integradas.
 * Branches de Features: Criadas a partir da “develop” para implementar novas funcionalidades ou corrigir bugs. Após a conclusão, um pull request é feito 
