@@ -103,17 +103,17 @@ Para manter a conexão entre tarefas e requisitos, cada tarefa recebe uma refer�
 
 A estimativa de esforço de cada tarefa é realizada utilizando a técnica do **Planning Poker**. A equipe define os pontos de complexidade e o tempo necessário para concluir a tarefa, com base na tabela de pesos a seguir:
 
-| Peso | Dias           | Horas        |
-|------|----------------|--------------|
-| 1    | 30 min         | 5 min        |
-| 2    | 1h             | 15 min       |
-| 3    | 1 dia          | 2h           |
-| 5    | 2 dias         | 4h           |
-| 8    | 5 dias         | 10h          |
-| 13   | 10 dias        | 20h          |
-| 21   | 15 dias        | 30h          |
-| 34   | 20 dias        | 40h          |
-| 55   | Quase impossível | Quase impossível |
+| Peso | Dias           | 
+|------|----------------|
+| 1    | 1h             | 
+| 2    | 3h             | 
+| 3    | 4h30min        | 
+| 5    | 5h50min        | 
+| 8    | 7h             | 
+| 13   | 9h30min        | 
+| 21   | 13h            | 
+| 34   | 20h            | 
+| 55   | Quase impossível | 
 
 <h1> 🏁 Conclusão <h1>
 
