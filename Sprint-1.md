@@ -31,8 +31,7 @@ Os requisitos abrangidos por essa sprint são:
 
 # 🧷 Arquitetura em bloco
 
-![image](https://github.com/user-attachments/assets/0575aeb6-a4bf-4317-a8a3-0fa6c296e0d1)
-
+![image](https://github.com/user-attachments/assets/45a4a54b-64f9-4c7b-b0c8-c6c014188698)
 
 # Modelo de Dados
 
