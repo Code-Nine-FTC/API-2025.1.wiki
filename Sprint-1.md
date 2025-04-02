@@ -36,7 +36,7 @@ Os requisitos abrangidos por essa sprint são:
 
 # Modelo de Dados
 
-![image](https://github.com/Code-Nine-FTC/API-2025.1/blob/main/docs/API-2025-BDModel.png)
+![WhatsApp Image 2025-04-01 at 21 06 45_891d884a](https://github.com/user-attachments/assets/108810d5-53b2-403e-af8d-b6490bd97a96)
 
 
 
