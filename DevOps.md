@@ -67,16 +67,22 @@ O fluxo de desenvolvimento é organizado em uma estratégia de branches para gar
 
 # 📑 Rastreabilidade de requisitos:
 
-A rastreabilidade de requisitos permite monitorar cada requisito ao longo do ciclo de desenvolvimento, ligando-os diretamente às atividades de implementação e validação. No nosso projeto, cada requisito é identificado por um nome e um ID único. Para garantir rastreabilidade, todo commit deve seguir o padrão: 
+A rastreabilidade de requisitos permite monitorar cada requisito ao longo do ciclo de desenvolvimento, ligando-os diretamente às atividades de implementação e validação. No nosso projeto, cada requisito é identificado por um nome e um ID único, seguindo uma hierarquia entre requisitos, itens do Product Backlog e tarefas do Sprint Backlog. Onde:
+   - Requisitos: Divididos entre requisitos funcionais e não-funcionais
+   - Product Backlog: Referenciam um requisito, utilizando seu número seguido de um titulo referente ao item, com detalhes em sua descrição. </br>
+   Exemplo: <RF/RNF>(numero)<titulo-do-item> / RF02 - Gerenciamento de tipos de alerta.
+   - Sprint Backlog: Divididos por iteração do projeto (Sprints), pertencem à um item do Product Backlog e representam tarefas a serem feitas. Seguindo o formato: (#id-product-backlog) - <Nome da tarefa> / #1 - Cadastro de tipos de alerta, contendo mais detalhes na sua descrição.
 
+ Para garantir rastreabilidade, todo commit deve seguir o padrão: 
 
 * Criação de branch de feature ->
-  - <p> feature/(#1)atualizacao-banco Número da Task no Repositório Remover parênteses
+  - <p> <nome_da_mudança>/(#numerodatask)<nome-da-task>
+  - <p> feat/#1-atualizacao-banco 
 
 * Criação de branch de hotfix ->
 hotfix/(#1)atualizacao-banco Número da Task no Repositório Remover parenteses
 
-Colocar Tags na versão final da Main
+Colocar Tags e criar uma release na branch main, e nos seus submodulos correspondentes.
 
 Tipos de Commit -> (feat|fix|docs|style|refactor|test|chore|build)
   - feat -> Nova feature implementada
