@@ -2,7 +2,7 @@
 
 ## 🔗 Links das páginas do Wiki
 
-* Sprint 1: [acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Sprint-1)
-* Sprint 2: [Em Processo!]
+* Sprint 1: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Sprint-1)
+* Sprint 2: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Sprint-2)
 * Sprint 3: [Em Processo!]
 * DEVOPS: [acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/DevOps)
