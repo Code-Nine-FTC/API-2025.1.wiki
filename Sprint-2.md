@@ -15,10 +15,10 @@
 # 🎯 Objetivos da Sprint
 Os requisitos abrangidos por essa sprint são:
 
-* - DashBoard
-* - Criação de alertas Automático
-* - Recepção dos dados do banco de dados intermediário (MongoDB)
-* - Inserts no banco de dados final (PostGresql)
+* DashBoard
+* Criação de alertas Automático
+* Recepção dos dados do banco de dados intermediário (MongoDB)
+* Inserts no banco de dados final (PostGresql)
 
 
 
