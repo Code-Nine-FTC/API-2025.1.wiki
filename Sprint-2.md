@@ -1,5 +1,3 @@
-# Api 2025.1
-
 <h1 align="center">
   07/04/2025 - 27/04/2025
 </h1>
@@ -11,8 +9,8 @@
 
 ## Links gerais
 
-* Repositório do Back-End: [acesse aqui!](https://github.com/[Code-Nine-FTC/API-2025.1-Backend](https://github.com/Code-Nine-FTC/API-2025.1-Backend/tree/main)/tree/main)
-* Repositório do Front-End: [acesse aqui!](https://github.com/[Code-Nine-FTC/API-2025.1-Frontend](https://github.com/Code-Nine-FTC/API-2025.1-Frontend/tree/main)/tree/main)
+* Repositório do Back-End: [acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1-Backend/tree/ed800c1f0242e7b6803662e4970290cfe6832938)
+* Repositório do Front-End: [acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1-Frontend/tree/dda4fe47300d352d71ae320ee34c7b275c5a0297)
 
 # 🎯 Objetivos da Sprint
 Os requisitos abrangidos por essa sprint são:
