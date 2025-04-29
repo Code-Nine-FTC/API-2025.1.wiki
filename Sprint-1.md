@@ -32,7 +32,8 @@ Os requisitos abrangidos por essa sprint são:
 
 # Modelo de Dados
 
-![WhatsApp Image 2025-04-01 at 21 06 45_891d884a](https://github.com/user-attachments/assets/108810d5-53b2-403e-af8d-b6490bd97a96)
+![novoGitflow](https://github.com/user-attachments/assets/edb07071-594c-4b7a-ae23-28945bd4c72f)
+
 
 
 
