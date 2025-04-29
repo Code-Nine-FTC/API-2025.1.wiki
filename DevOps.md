@@ -65,33 +65,85 @@ O fluxo de desenvolvimento é organizado em uma estratégia de branches para gar
 # 📢 Comunicação da Equipe
 * O WhatsApp e Discord foram nossa ferramenta principal pela praticidade e agilidade na troca de informações. Para facilitar o acesso a recursos importantes, a descrição do grupo contém links para a documentação DevOps, padrões de commit, exemplos de rotas e diretrizes do projeto.
 
-# 📑 Rastreabilidade de requisitos:
+## 📑 Rastreabilidade de Requisitos
 
-A rastreabilidade de requisitos permite monitorar cada requisito ao longo do ciclo de desenvolvimento, ligando-os diretamente às atividades de implementação e validação. No nosso projeto, cada requisito é identificado por um nome e um ID único, seguindo uma hierarquia entre requisitos, itens do Product Backlog e tarefas do Sprint Backlog. Onde:
-   - Requisitos: Divididos entre requisitos funcionais e não-funcionais
-   - Product Backlog: Referenciam um requisito, utilizando seu número seguido de um titulo referente ao item, com detalhes em sua descrição. </br>
-   Exemplo: <RF/RNF>(numero)<titulo-do-item> / RF02 - Gerenciamento de tipos de alerta.
-   - Sprint Backlog: Divididos por iteração do projeto (Sprints), pertencem à um item do Product Backlog e representam tarefas a serem feitas. Seguindo o formato: (#id-product-backlog) - <Nome da tarefa> / #1 - Cadastro de tipos de alerta, contendo mais detalhes na sua descrição.
+A **rastreabilidade de requisitos** garante o acompanhamento de cada requisito ao longo do ciclo de desenvolvimento, conectando-os diretamente às atividades de implementação e validação.
 
- Para garantir rastreabilidade, todo commit deve seguir o padrão: 
+### 🧩 Estrutura
 
-* Criação de branch de feature ->
-  - <p> <nome_da_mudança>/(#numerodatask)<nome-da-task>
-  - <p> feat/#1-atualizacao-banco 
+- **Requisitos:**
+  - **RF** – Requisitos Funcionais  
+  - **RNF** – Requisitos Não-Funcionais  
 
-* Criação de branch de hotfix ->
-hotfix/(#1)atualizacao-banco Número da Task no Repositório Remover parenteses
+- **Product Backlog:**  
+  Cada item referencia um requisito, usando seu número e título.  
+  **Formato:**  
+  `RF/RNF<numero> - <título-do-item>`  
+  **Exemplo:**  
+  `RF02 - Gerenciamento de tipos de alerta`
 
-Colocar Tags e criar uma release na branch main, e nos seus submodulos correspondentes.
+- **Sprint Backlog:**  
+  Itens divididos por **sprint**, representando tarefas relacionadas ao Product Backlog.  
+  **Formato:**  
+  `#<id-product-backlog> - <nome-da-tarefa>`  
+  **Exemplo:**  
+  `#1 - Cadastro de tipos de alerta`
 
-Tipos de Commit -> (feat|fix|docs|style|refactor|test|chore|build)
-  - feat -> Nova feature implementada
-  - fix -> Arrumando código implementado
-  - docs -> Documentação do Projeto
-  - style -> Mudanças no estilo do projeto, não mudanças que corrigem o estilo do projeto
-  - refactor -> Alteração do Código sem alterar o funcionamento da funcionalidade
-  - chore -> Código que não altera nada no projeto
-  - build -> Inicialização de um ambiente
+---
+
+## 🔀 Commits e Branches
+
+Para manter a rastreabilidade, siga os padrões abaixo:
+
+### 🔧 Criação de Branches
+
+- **Feature:**
+
+`feature/#<RF_id>/#[task_id](descricao_tarefa)`
+
+`Exemplo: feature/#RF02/#1-adicionar-funcionalidade-alerta`
+
+- **Hotfix:**
+
+`hotfix/#<RF_id>/#[task_id](descricao_tarefa)`
+
+`Exemplo: hotfix/#RF03/#2-corrigir-erro-alerta`
+
+
+> ❗ Remover parênteses dos números nas branches.
+
+### 🏷️ Tags e Releases
+
+- Ao finalizar uma sprint ou entrega:
+- Criar uma **tag** na branch `main` (ex: `v1.0.0`)
+- Criar uma **release** correspondente no repositório
+- Adicionar as **tags também nos submódulos**, se houver
+
+---
+
+## 📝 Padrão de Commits
+
+Utilize os seguintes _types_ no início da mensagem do commit:
+
+| Tipo       | Descrição                                                |
+|------------|----------------------------------------------------------|
+| `feat`     | Nova funcionalidade                                      |
+| `fix`      | Correção de bug                                          |
+| `docs`     | Atualizações de documentação                             |
+| `style`    | Mudanças visuais/estilo (sem impacto no funcionamento)  |
+| `refactor` | Refatoração (melhoria de código sem alterar comportamento)|
+| `test`     | Adição ou ajuste de testes                               |
+| `chore`    | Tarefas de manutenção (ex: scripts, configs)             |
+| `build`    | Configuração de build e dependências                     |
+
+---
+
+## 🔁 Fluxo de Branches
+
+*Imagem ilustrativa do fluxo Git Flow*
+
+<img src="https://github.com/user-attachments/assets/23ad8add-77c1-4e65-a9b5-12f9b37dcffc" alt="Gitflow" width="600"/>
+
 
 ## 📝 Processo de Criação de Tarefas  
 
