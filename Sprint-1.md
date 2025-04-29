@@ -28,13 +28,12 @@ Os requisitos abrangidos por essa sprint são:
 
 # 🧷 Arquitetura em bloco
 
-![image](https://github.com/user-attachments/assets/45a4a54b-64f9-4c7b-b0c8-c6c014188698)
+
+![Imagem do WhatsApp de 2025-04-27 à(s) 18 57 48_d67aee6a](https://github.com/user-attachments/assets/5b7d732c-28c4-434f-a775-a8ab7e5067ec)
 
 # Modelo de Dados
 
-![novoGitflow](https://github.com/user-attachments/assets/edb07071-594c-4b7a-ae23-28945bd4c72f)
-
-
+![image](https://github.com/user-attachments/assets/323ac312-d661-4244-b91e-d1c137e7b9b0)
 
 
 Instituição: Fatec São José dos Campos - Prof. Jessen Vidal
