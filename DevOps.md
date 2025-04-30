@@ -142,7 +142,7 @@ Utilize os seguintes _types_ no início da mensagem do commit:
 
 *Imagem ilustrativa do fluxo Git Flow*
 
-<img src="https://github.com/user-attachments/assets/23ad8add-77c1-4e65-a9b5-12f9b37dcffc" alt="Gitflow" width="600"/>
+<img src="https://github.com/user-attachments/assets/e97ab926-8dca-42a7-8991-d6cd99c7bebd" alt="Gitflow" width="600"/>
 
 
 ## 📝 Processo de Criação de Tarefas  
