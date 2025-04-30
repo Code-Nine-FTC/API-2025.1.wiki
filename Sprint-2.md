@@ -6,6 +6,12 @@
 # 📑 Sobre o projeto:
 
 * Na segunda entrega, foram criados o dashboard, criação dos alertas automático, recepção dos dados, que é armazenado e um banco intermediário (MongoDB)
+# 📚 Backlog da Segunda Sprint
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/cf9d8d60-981f-42d6-9ae6-9d0061fb81f6" alt="Backlog - Sprint 2" width="600"/>
+</div>
+
 
 ## Links gerais
 
