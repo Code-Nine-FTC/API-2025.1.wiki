@@ -99,18 +99,15 @@ Para manter a rastreabilidade, siga os padrões abaixo:
 
 - **Feature:**
 
-`feature/#<RF_id>/#[task_id](descricao_tarefa)`
+`feature/(nome_funcionalidade)`
 
-`Exemplo: feature/#RF02/#1-adicionar-funcionalidade-alerta`
+`Exemplo: feature/adicionar-funcionalidade-alerta`
 
 - **Hotfix:**
 
-`hotfix/#<RF_id>/#[task_id](descricao_tarefa)`
+`hotfix/(descricao_tarefa)`
 
-`Exemplo: hotfix/#RF03/#2-corrigir-erro-alerta`
-
-
-> ❗ Remover parênteses dos números nas branches.
+`Exemplo: hotfix/corrigir-erro-alerta`
 
 ### 🏷️ Tags e Releases
 
@@ -142,13 +139,30 @@ Utilize os seguintes _types_ no início da mensagem do commit:
 |------|-----------------------------|
 | F    | Frontend |
 | WS   | Weather Service (Gerenciamento de entidades) |
-| DPS  | Data Processor Service (Processamento de dados) |
+| DP  | Data Processor Service (Processamento de dados) |
 | SD   | Shared Database (Banco compartilhado) |
 
+*Formato do commit*
+
+- `<Requisito(N)> - #<Repositório(N)> - <Título do commit>`
+
+Onde: 
+
+Requisito = Tipo do requisito (funcional/não funcional)
+
+N = Número do requisito
+
+- `Exemplo: RF03`
+
+Repositório = Prefixo do repositório (F/WS/DPS/SD)
+
+N = Número da tarefa correspondente no repositório
+
+- `Exemplo: #WS3`
 
 *Exemplo de commit*
 
-- `feat:  RF01  - #F2 - Tela de listagem de estações criada`
+- `feat: RF01 - #F2 - Tela de listagem de estações criada`
 
 ## 🔁 Fluxo de Branches
 
