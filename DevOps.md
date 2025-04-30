@@ -182,7 +182,11 @@ A estimativa de esforço de cada tarefa é realizada utilizando a técnica do **
 <h4>Em resumo, a aplicação dessas práticas e ferramentas não só facilita o desenvolvimento de novas funcionalidades e correções, mas também torna o processo mais transparente, eficiente e colaborativo.<h4>
 
 
+<h5> Referências bibliográficas <h5>
 
+FOWLER,	Martin.	Continuous	Integration.	2006.	Disponível	em: 
+
+- 🫱 [Clique aqui!](https://martinfowler.com/articles/continuousIntegration.html)
 
 
 
