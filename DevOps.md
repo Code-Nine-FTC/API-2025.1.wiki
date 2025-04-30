@@ -138,6 +138,18 @@ Utilize os seguintes _types_ no início da mensagem do commit:
 
 ---
 
+| Tipo | Repositório correspondente |
+|------|-----------------------------|
+| F    | Frontend |
+| WS   | Weather Service (Gerenciamento de entidades) |
+| DPS  | Data Processor Service (Processamento de dados) |
+| SD   | Shared Database (Banco compartilhado) |
+
+
+*Exemplo de commit*
+
+- `feat:  RF01  - #F2 - Tela de listagem de estações criada`
+
 ## 🔁 Fluxo de Branches
 
 *Imagem ilustrativa do fluxo Git Flow*
