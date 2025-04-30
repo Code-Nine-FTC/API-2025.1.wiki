@@ -29,8 +29,7 @@ Os requisitos abrangidos por essa sprint são:
 # 🧷 Arquitetura em bloco
 
 
-![Imagem do WhatsApp de 2025-04-27 à(s) 18 57 48_d67aee6a](https://github.com/user-attachments/assets/5b7d732c-28c4-434f-a775-a8ab7e5067ec)
-
+![image](https://github.com/user-attachments/assets/ff35d81a-a34a-44f6-80bc-e8365b9bdb0a)
 # Modelo de Dados
 
 ![image](https://github.com/user-attachments/assets/323ac312-d661-4244-b91e-d1c137e7b9b0)
