@@ -4,7 +4,6 @@
 
 **QA (Quality Assurance)**, ou Garantia de Qualidade, é um conjunto de práticas sistemáticas e organizadas com o objetivo de assegurar que o software desenvolvido atenda aos requisitos funcionais e não funcionais definidos, além de garantir sua confiabilidade, desempenho e segurança.
 
-Em metodologias ágeis, o papel do QA vai além da simples detecção de erros. Ele é responsável por acompanhar todo o ciclo de desenvolvimento, validando continuamente os processos e entregas, garantindo que cada funcionalidade esteja de acordo com as expectativas do usuário final.
 
 ---
 
