@@ -90,6 +90,11 @@ A **rastreabilidade de requisitos** garante o acompanhamento de cada requisito a
   `#1 - Cadastro de tipos de alerta`
 
 ---
+## 🛠️ Git Workflow
+
+<img src="https://github.com/user-attachments/assets/a82a4dca-93a4-4bfd-a813-7c7738ee557c" alt="Gitflow" width="600"/>
+
+
 
 ## 🔀 Commits e Branches
 
@@ -166,7 +171,7 @@ N = Número da tarefa correspondente no repositório
 
 ## 🔁 Fluxo de Branches
 
-*Imagem ilustrativa do fluxo Git Flow*
+*Imagem ilustrativa do fluxo Git*
 
 <img src="https://github.com/user-attachments/assets/e97ab926-8dca-42a7-8991-d6cd99c7bebd" alt="Gitflow" width="600"/>
 
