@@ -16,6 +16,12 @@
 * Repositório do Back-End: [acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1-Backend/tree/ed800c1f0242e7b6803662e4970290cfe6832938)
 * Repositório do Front-End: [acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1-Frontend/tree/dda4fe47300d352d71ae320ee34c7b275c5a0297)
 
+# 📃 Backlog da Sprint 1
+
+<img src="https://github.com/user-attachments/assets/e411515f-79c6-4c01-80a4-d774ba5a98b9" alt=" Product - Backlog " width="600"/>
+
+
+
 # 🎯 Objetivos da Sprint
 Os requisitos abrangidos por essa sprint são:
 
