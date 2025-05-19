@@ -98,9 +98,9 @@ A **rastreabilidade de requisitos** garante o acompanhamento de cada requisito a
 
 Para manter a rastreabilidade, siga os padrões abaixo:
 
-# 📖 Criação de Branches
+## 📖 Criação de Branches
 
-## 🔧 Feature
+### 🔧 Feature
 
 Usado para o desenvolvimento de **novas funcionalidades**.
 
@@ -112,7 +112,7 @@ Usado para o desenvolvimento de **novas funcionalidades**.
 
 ---
 
-## 🛠️ Hotfix
+### 🛠️ Hotfix
 
 Utilizado para **correções rápidas** em produção.
 
@@ -124,7 +124,7 @@ Utilizado para **correções rápidas** em produção.
 
 ---
 
-## 🧪 Develop
+### 🧪 Develop
 
 Branch principal de desenvolvimento.  
 Todas as branches de `feature` e `hotfix` devem ser **mergeadas aqui primeiro**.
@@ -134,7 +134,7 @@ Todas as branches de `feature` e `hotfix` devem ser **mergeadas aqui primeiro**.
 
 ---
 
-## 🚀 Release
+### 🚀 Release
 
 Utilizado para preparar uma **nova versão** para produção.  
 Permite realizar ajustes finais como correções, testes e documentações.
@@ -147,7 +147,7 @@ Permite realizar ajustes finais como correções, testes e documentações.
 
 ---
 
-## 🏁 Main
+### 🏁 Main
 
 Contém o código da **versão estável e em produção**.  
 Não deve receber commits diretos. Apenas merges aprovados vindos de `release` ou `hotfix`.
