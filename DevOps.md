@@ -94,25 +94,69 @@ A **rastreabilidade de requisitos** garante o acompanhamento de cada requisito a
 
 <img src="https://github.com/user-attachments/assets/a82a4dca-93a4-4bfd-a813-7c7738ee557c" alt="Gitflow" width="600"/>
 
-
-
 ## 🔀 Commits e Branches
 
 Para manter a rastreabilidade, siga os padrões abaixo:
 
-### 🔧 Criação de Branches
+# 📖 Criação de Branches
 
-- **Feature:**
+## 🔧 Feature
 
-`feature/(nome_funcionalidade)`
+Usado para o desenvolvimento de **novas funcionalidades**.
 
-`Exemplo: feature/adicionar-funcionalidade-alerta`
+- **Padrão:**  
+  `feature/nome-da-funcionalidade`
 
-- **Hotfix:**
+- **Exemplo:**  
+  `feature/adicionar-alerta-de-erro`
 
-`hotfix/(descricao_tarefa)`
+---
 
-`Exemplo: hotfix/corrigir-erro-alerta`
+## 🛠️ Hotfix
+
+Utilizado para **correções rápidas** em produção.
+
+- **Padrão:**  
+  `hotfix/descricao-da-correcao`
+
+- **Exemplo:**  
+  `hotfix/corrigir-carregamento-dashboard`
+
+---
+
+## 🧪 Develop
+
+Branch principal de desenvolvimento.  
+Todas as branches de `feature` e `hotfix` devem ser **mergeadas aqui primeiro**.
+
+- **Padrão:**  
+  `develop`
+
+---
+
+## 🚀 Release
+
+Utilizado para preparar uma **nova versão** para produção.  
+Permite realizar ajustes finais como correções, testes e documentações.
+
+- **Padrão:**  
+  `release/versao`
+
+- **Exemplo:**  
+  `release/1.2.0`
+
+---
+
+## 🏁 Main
+
+Contém o código da **versão estável e em produção**.  
+Não deve receber commits diretos. Apenas merges aprovados vindos de `release` ou `hotfix`.
+
+- **Padrão:**  
+  `main`
+
+---
+
 
 ### 🏷️ Tags e Releases
 
