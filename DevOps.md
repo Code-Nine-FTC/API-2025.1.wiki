@@ -171,7 +171,6 @@ N = Número da tarefa correspondente no repositório
 
 ## 🔁 Fluxo de Branches
 
-*Imagem ilustrativa do fluxo Git*
 
 <img src="https://github.com/user-attachments/assets/4756705e-e2b4-4cda-bc45-e8d4f7e22da8" alt="fluxo de branches" width="600"/>
 
