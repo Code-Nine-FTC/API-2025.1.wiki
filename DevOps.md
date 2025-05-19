@@ -173,8 +173,7 @@ N = Número da tarefa correspondente no repositório
 
 *Imagem ilustrativa do fluxo Git*
 
-<img src="https://github.com/user-attachments/assets/e97ab926-8dca-42a7-8991-d6cd99c7bebd" alt="Gitflow" width="600"/>
-
+<img src="https://github.com/user-attachments/assets/4756705e-e2b4-4cda-bc45-e8d4f7e22da8" alt="fluxo de branches" width="600"/>
 
 ## 📝 Processo de Criação de Tarefas  
 
