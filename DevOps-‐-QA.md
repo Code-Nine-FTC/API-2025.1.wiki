@@ -2,7 +2,7 @@
 
 ### O que é QA?
 
-**QA (Quality Assurance)**, ou Garantia de Qualidade, é um conjunto de práticas sistemáticas e organizadas com o objetivo de assegurar que o software desenvolvido atenda aos requisitos funcionais e não funcionais definidos, além de garantir sua confiabilidade, desempenho e segurança.
+Quality Assurance (QA) é uma área cujo principal objetivo é garantir que o software atenda aos padrões de qualidade definidos em todas as etapas do desenvolvimento. Isso envolve a definição de processos, a realização de testes (manuais e automatizados), a prevenção de falhas e o acompanhamento contínuo do desempenho do sistema. No contexto de DevOps, o QA trabalha integrado às equipes de desenvolvimento e operações, promovendo a automação, a melhoria contínua e a entrega de softwares confiáveis, seguros e eficientes.
 
 
 ---
