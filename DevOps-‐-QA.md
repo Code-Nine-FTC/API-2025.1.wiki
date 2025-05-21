@@ -2,7 +2,7 @@
 
 ### O que é QA?
 
-Quality Assurance (QA) é uma área cujo principal objetivo é garantir que o software atenda aos padrões de qualidade definidos em todas as etapas do desenvolvimento. Isso envolve a definição de processos, a realização de testes (manuais e automatizados), a prevenção de falhas e o acompanhamento contínuo do desempenho do sistema. No contexto de DevOps, o QA trabalha integrado às equipes de desenvolvimento e operações, promovendo a automação, a melhoria contínua e a entrega de softwares confiáveis, seguros e eficientes.
+Quality Assurance (QA) é uma área cujo principal objetivo é garantir que o software atenda aos padrões de qualidade definidos em todas as etapas do desenvolvimento. Isso envolve a definição de processos, a realização de testes (manuais e automatizados), a prevenção de falhas e o acompanhamento contínuo do desempenho do sistema. 
 
 
 ---
