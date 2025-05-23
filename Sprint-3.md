@@ -4,9 +4,9 @@
 
 # 📑 Sobre o projeto:
 
-* Na segunda entrega, foram criados o dashboard, criação dos alertas automático, recepção dos dados, que é armazenado e um banco intermediário (MongoDB)
+* Na terceira entrega, foram entregues os jogos educacionais com base em temas de meterologia e os equipamentos que são utilizados,
 
-# 📚 Backlog da Segunda Sprint
+# 📚 Backlog da Terceira Sprint
 
 <div align="center">
 
@@ -22,6 +22,8 @@
 # 🎯 Objetivos da Sprint
 Os requisitos abrangidos por essa sprint são:
 
+* Jogos educativos
+* Atualização dos gráficos
 
 Instituição: Fatec São José dos Campos - Prof. Jessen Vidal
 
