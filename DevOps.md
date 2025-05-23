@@ -1,7 +1,9 @@
 <h1 align="center"> DevOps <h1>
 
-* Product Backlog: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Product-Backlog)
-* Requisitos: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Requirements)
+- Product Backlog: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Product-Backlog)
+- Requisitos: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Requirements)
+- Andamento da equipe: [Acesse aqui!](https://github.com/orgs/Code-Nine-FTC/projects/1/views/1)
+- Gráficos as sprints: [Acesse aqui!](https://github.com/orgs/Code-Nine-FTC/projects/1/insights/12)
 
 # 📑 Integração Contínua:
 
