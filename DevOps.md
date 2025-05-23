@@ -1,5 +1,8 @@
 <h1 align="center"> DevOps <h1>
 
+* Product Backlog: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Product-Backlog)
+* Requisitos: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Requirements)
+
 # 📑 Integração Contínua:
 
 * A Integração Contínua (Continuous Integration - CI) é uma prática de desenvolvimento de software na qual os desenvolvedores frequentemente integram seu código em um repositório compartilhado, permitindo detecção rápida de erros. O processo geralmente envolve automação para compilação, testes e validação do código antes da integração final.
