@@ -11,7 +11,7 @@
 
 * Na primeira entrega, foram definidos a arquitetura em blocos do projeto e os recursos essenciais para parâmetros, estações e alertas, permitindo cadastro, visualização, edição e exclusão.
 
-# 📃 Backlog da Sprint 1
+# 📚 Backlog da Sprint 1
 
 <img src="https://github.com/user-attachments/assets/e411515f-79c6-4c01-80a4-d774ba5a98b9" alt=" Product - Backlog " width="600"/>
 
