@@ -4,7 +4,7 @@
 
 # 📑 Sobre o projeto:
 
-* Na terceira entrega, foram entregues os jogos educacionais com base em temas de meterologia e os equipamentos que são utilizados,
+* Na terceira entrega, foram entregues os jogos educacionais com base em temas de meteorologia e os equipamentos que são utilizados, sincronização dos dados enviados da placa para o sistema utilizando MQQT e Eclipse Mosquitto, melhoria dos gráficos, sistema de relatórios.
 
 # 📚 Backlog da Terceira Sprint
 
@@ -24,6 +24,8 @@ Os requisitos abrangidos por essa sprint são:
 
 * Jogos educativos
 * Atualização dos gráficos
+* Sincronização do envio dos dados
+* Sistema de relatórios
 
 Instituição: Fatec São José dos Campos - Prof. Jessen Vidal
 
