@@ -1,4 +1,4 @@
-# 🛠️ Tutoriais para rodar o projeto
+# 🛠️ Tutoriais para iniciar o projeto
 
 - Sobre o deploy: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/blob/main/docs/deploy.pdf)
 - Sobre o Frontend: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1-Frontend/tree/dda4fe47300d352d71ae320ee34c7b275c5a0297)
