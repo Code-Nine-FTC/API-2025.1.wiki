@@ -1,0 +1,5 @@
+![Auth_user](https://github.com/user-attachments/assets/ca6684f6-5dbc-4e5b-ba59-c748ece54f11)
+![Alert_Type](https://github.com/user-attachments/assets/dcf53a5d-b107-485d-8006-3569d73e0ed0)
+![Weather_Station](https://github.com/user-attachments/assets/b7e01e36-0fb6-4fb9-a592-344f31dcb1e8)
+![Dashboard](https://github.com/user-attachments/assets/b507906f-11b6-449d-a256-9f264dc13eaa)
+![Parameter_type](https://github.com/user-attachments/assets/3bbc7dd3-92e0-4bf5-b92e-99e37fa3ea7b)
