@@ -1,9 +1,10 @@
-# Bem-vindo à Home da API-2025.1!
+## 🔗 Links Para te ajudar
 
-## 🔗 Links das páginas do Wiki
+### Para iniciar corretamente o projeto: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Tutoriais)
+### Entenda o nosso processo: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Processos)
 
-* Tutoriais: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Tutoriais)
-* Processo: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Processos)
+
+# Resumo das Sprints
 
 | Sprint | Período               | Entregas Realizadas                                                                                                                                     | Saiba Mais                         |
 |--------|------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
