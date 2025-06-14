@@ -3,8 +3,21 @@
 ## 🔗 Links das páginas do Wiki
 
 * Tutoriais: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Tutoriais)
-* Sprint 1: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Sprint-1)
-* Sprint 2: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Sprint-2)
-* Sprint 3: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Sprint-3)
-* DEVOPS: [acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Processos)
+* Processo: [Acesse aqui!](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Processos)
+
+| Sprint | Período               | Entregas Realizadas                                                                                                                                     | Saiba Mais                         |
+|--------|------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| 1ª     | 10/03/2025 - 30/03/2025 | - Definição da arquitetura em blocos  <br> - CRUD de Estações, Parâmetros, Alertas, Tipo de Alertas e Tipo de Parâmetros                              | [Ver Detalhes](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Sprint-1) |
+| 2ª     | 07/04/2025 - 27/04/2025 | - Criação do Dashboard  <br> - Alertas automáticos  <br> - Integração com MongoDB (banco intermediário)  <br> - Inserts no PostgreSQL (banco final)   | [Ver Detalhes](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Sprint-2) |
+| 3ª     | 05/05/2025 - 25/05/2025 | - Jogos educativos  <br> - Sincronização de dados via MQTT e Mosquitto  <br> - Atualização dos gráficos  <br> - Sistema de relatórios                 | [Ver Detalhes](https://github.com/Code-Nine-FTC/API-2025.1/wiki/Sprint-3) |
+
+
+
+
+
+
+
+
+
+
 
