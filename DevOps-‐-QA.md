@@ -43,18 +43,6 @@ Gráficos são utilizados para monitorar o andamento das sprints e verificar pos
 - **Indicador de Qualidade:**  
   O código deve passar no Quality Gate para seguir para os próximos ambientes, garantindo que apenas entregas com qualidade aceitável sejam liberadas.
 
-#### 🔹 Second Look
-
-Um processo adicional de revisão, chamado Second Look, acontece depois da avaliação inicial, onde outro profissional ou equipe faz uma análise detalhada do código. Isso aumenta as chances de identificar problemas que passaram despercebidos na primeira avaliação.
-
-#### 🔹 QA de desenvolvimento
-
-Após o pull request, o código passa por uma avaliação mais detalhada do QA de Desenvolvimento, onde a funcionalidade é testada em um ambiente mais controlado para detectar erros e validar se a solução atende aos requisitos do projeto. 
-
-#### 🔹 On Commit
-
-A cada commit, o código passa por uma validação inicial. Isso pode incluir processos de Build, Linter/Mypy (para garantir que o código siga os padrões de estilo e qualidade) e Testes (para detectar falhas de funcionalidade ou lógica).
-
 ---
 
 ### 🛠️ Ferramentas Utilizadas
