@@ -239,7 +239,7 @@ N = Número da tarefa correspondente no repositório
 
 ## Fluxo de Branches
 
-<img src="https://github.com/user-attachments/assets/5d34b1c5-db31-4cb2-aae7-f4afd34805c9" alt="fluxo de branches" width="600"/>
+<img src="https://github.com/user-attachments/assets/c08e8456-c109-4bf5-8758-20cda7802f32" alt="fluxo de branches" width="600"/>
 
 ## Processo de Criação de Tarefas  
 
